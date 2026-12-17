@@ -216,5 +216,4 @@ async def main(page: ft.Page):
     page.run_task(loop)
 
 
-if __name__ == "__main__":
-    ft.run(main)
+ft.app(target=main)
